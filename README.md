@@ -436,6 +436,7 @@
 - 🟡 **[Antigravity Tradução PT-BR](https://github.com/Emertels/Antigravity-Traducao-PTBR)** — Portable Brazilian Portuguese localization package for Antigravity Desktop. `pt-BR`
 - 🟡 **[Antigravity Smart RTL (`mmnaderi`)](https://github.com/mmnaderi/antigravity-rtl)** — Smart right-to-left UI and typography patcher for Antigravity & Antigravity IDE supporting Persian, Arabic, and Hebrew without disrupting code blocks. `RTL`
 - 🟡 **[RZ Antigravity RTL](https://github.com/rezasalimi01/rz-antigravity-rtl)** — High-performance Persian & Arabic RTL typography engine with offline fonts and strict Monaco editor isolation. `RTL`
+- 🟡 **[AntiGravity RU (`Lasckuer`)](https://github.com/Lasckuer/antigravity-ru)** — Zero-telemetry Russian localization (Windows / macOS / Linux) for Google Antigravity 2.0 with hybrid Dev-Russian mode (keeps Git/IDE/MCP terms in English), local prompt Secret Guard, 3-tab settings panel, SHA-256 verified installers, and clean factory rollback. `ru-RU`
 
 ---
 
