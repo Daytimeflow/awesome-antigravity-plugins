@@ -113,6 +113,7 @@
 - 🟢 **[Antigravity iOS Simulator (`antigravity-ios-simulator`)](https://github.com/hooosberg/antigravity-ios-simulator)** — Headless macOS iOS Simulator side pane mirroring CoreSimulator IOSurface frames with touch/hardware forwarding, per-sim mute, and a global Traffic-Light FIFO queue (`sim-gate`) capping concurrent chats to 1 simulator. `macOS · Aux Pane Sidecar + Skill`
 - 🟢 **[Swarm Studio (`agy-hive-studio`)](https://github.com/pcchbdhwu/agy-hive-studio)** — Zero-dependency read-only `/swarm` MCP App (`aux_pane`, `global`, `inline`) pairing a WebGL2 Monet horizon stage with a 0-LLM Chinese progress digest, ETag delta polling, and 2 skills. `Cross-Platform · MCP App + Skills`
 - 🟢 **[Local HTML Preview (`local-html-preview`)](https://github.com/RickyL-2000/local-html-preview)** — Side-pane MCP App rendering any local HTML file and its relative CSS, JS, images, and Range-seekable WAV/FLAC/MP4 media over an isolated loopback server, with folder browsing, history, and one-click source jump. `Cross-Platform · MCP App + Skill + Rules`
+- 🟢 **[HTML Preview (`antigravity-html-preview`)](https://github.com/lzygogo/antigravity-html-preview)** — Zero-dependency local HTML live previewer in the Auxiliary Pane with sandboxed iframe rendering, native vector zoom, auto-reload on save, selection quoting, element picking for SVG/tables, and AI Q&A. `Aux Pane Sidecar + Skill + Rules`
 
 ### Interface Suites & Step Experience
 

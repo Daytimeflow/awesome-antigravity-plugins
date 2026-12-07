@@ -113,6 +113,7 @@
 - 🟢 **[Antigravity iOS Simulator (`antigravity-ios-simulator`)](https://github.com/hooosberg/antigravity-ios-simulator)** — macOS 无头 iOS 模拟器右侧辅助面板插件，直连 CoreSimulator IOSurface 镜像画面并透传触控与硬件按键，内置单机静音及全局红绿灯 FIFO 排队网关（`sim-gate`），限制多会话并发仅运行一台模拟器。`macOS · Aux Pane Sidecar + Skill`
 - 🟢 **[Swarm Studio (`agy-hive-studio`)](https://github.com/pcchbdhwu/agy-hive-studio)** — 零外部依赖的只读 `/swarm` 群聊看板 MCP App（支持侧栏、全局与内嵌三端），融合 WebGL2 莫奈海天画境、零 Token 中文进度手账、ETag 增量轮询与 2 项技能。`Cross-Platform · MCP App + Skills`
 - 🟢 **[Local HTML Preview (`local-html-preview`)](https://github.com/RickyL-2000/local-html-preview)** — 在右侧辅助栏直接渲染任意本地 HTML 及相对路径静态资源（含支持 HTTP 206 拖动的音视频），内置隔离回环服务、目录浏览、历史记录与一键切回源码。`Cross-Platform · MCP App + Skill + Rules`
+- 🟢 **[HTML Preview (`antigravity-html-preview`)](https://github.com/lzygogo/antigravity-html-preview)** — 零依赖本地 HTML 实时预览侧边栏插件，支持沙箱安全渲染、原生矢量缩放、保存自动刷新、划词引用、SVG 图表/表格元素框选与当前对话 AI 提问联动。`Aux Pane Sidecar + Skill + Rules`
 
 ### 桌面界面套件与步骤交互增强
 
