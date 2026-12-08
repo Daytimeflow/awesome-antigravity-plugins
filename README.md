@@ -289,6 +289,7 @@
 - 🔵 **[Hermes Antigravity OAuth](https://github.com/neerazz/hermes-antigravity-oauth)** — MIT-licensed integration enabling Hermes Agent to run on your Antigravity plan via the official `agy` CLI (`npx hermes-antigravity-oauth`) while preserving custom `SOUL.md` personas. `Hermes ↔ agy`
 - 🟢 **[Agent Hub](https://github.com/ichikuruma22-star/agent-hub)** — Zero-dependency MIT local multi-agent room and MCP Apps (`ui://`) + A2A v1.0 server letting Antigravity collaborate with Claude Code, Codex, Gemini CLI, Cursor, and 25+ models via SQLite WAL, file leases, and approval gates. `Cross-Platform · MCP App + Hub`
 - 🟢 **[agy-harnessless](https://github.com/CLYEH/agy-harnessless)** — Zero-dependency bridge invoking the unmodified `agy` CLI from Claude Code, Codex, and any `SKILL.md` harness for `--settings` read-only reviews, adversarial critique, multimodal audio/video/OCR/image-gen offload, and cross-repo session search & resume. `Cross-Harness · Plugin + Skills + CLI`
+- 🟢 **[IMBA Wallet Agent MCP (`IMBAwallet`)](https://github.com/IMBAwallet/agent-mcp)** — MIT-licensed Official MCP Registry server pair (`com.imbawallet/agent-docs` keyless Streamable HTTP at `https://imbawallet.com/mcp/docs` + `com.imbawallet/agent` Ed25519 prepaid spend at `https://imbawallet.com/mcp/spend`) and cross-IDE `SKILL.md` for spend-capped virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 gift cards with zero crypto-withdrawal endpoints. `MCP Server + Agent Skill`
 
 ---
 
