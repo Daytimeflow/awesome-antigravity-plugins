@@ -105,6 +105,7 @@
 - 🔵 **[Agy Bookmarks (`agy-bookmarks`)](https://github.com/LNPANDY/agy-bookmarks)** — 零外部依赖的会话内消息书签与跨长历史跳转插件：支持为提问或回复添加备注与五色标签，内置分片加载与防漂移滚动锁，实时同步悬浮抽屉与右侧辅助栏并支持导出 Markdown/JSON。`Aux Pane Sidecar + Desktop UI`
 - 🟢 **[Finder Explorer (`finder-explorer`)](https://github.com/jinxingtaire/finder-explorer)** — 零外部依赖的 macOS 原生 MCP App 插件，提供对话内联文件卡片与右侧 `aux_pane` 目录浏览器，支持双击调用访达（`open -R`）定位工作区或 `.gemini` 产物文件。`macOS · MCP App + Rules`
 - 🟢 **[Antigravity Codex Monitor](https://github.com/Lyl101010/antigravity-codex-monitor)** — 面向本地 OpenAI Codex CLI（`codex exec`）的右侧栏 MCP App 实时监控与 `codex-worker` 派单套件，纯本地轮询展示实时命令、高亮 Diff 与缓存指标，并内置 Git `--worktree` 隔离。`MCP App + Skill`
+- 🟢 **[Ajia Harness](https://github.com/TsaiWinky/ajia-harness)** — Antigravity 侧边栏 MCP App，调用本机 Codex 或 Claude Code CLI 在独立 Git worktree 中执行编码任务，支持查看变更和验证结果，并人工批准合并。`MCP App + Skill`
 - 🟢 **[Skill Dock](https://github.com/gjellerup1857/antigravity-skill-dock)** — 零依赖本地 MCP App 技能库管理面板，支持按需将本地总库技能导入当前项目、检视生效规则与技能，并在修改后通过双栏 Diff 双向回同步至总库。`Cross-Platform · MCP App + Skill + Hooks`
 - 🟢 **[Agent Dock](https://github.com/gjellerup1857/antigravity-agent-dock)** — 零依赖本地自定义智能体管理 MCP App，支持对话内联新建永久 Agent（`/new-agent`）、通过 PostToolUse 雷达一键收录子代理（`/save-agent`）及开关零常驻 Token 的 `@rules:agent-` 提及桥接。`Cross-Platform · MCP App + Skills + Hooks`
 - 🟢 **[MCP Dock](https://github.com/gjellerup1857/antigravity-mcp-dock)** — 零依赖本地 MCP 服务器管理面板，支持对话内联新建或批量导入 Stdio / Streamable HTTP 配置（`/new-mcp`）、实时连通探测、三层作用域落盘，以及密文自动脱敏隔离。`Cross-Platform · MCP App + Skills + Hooks`
