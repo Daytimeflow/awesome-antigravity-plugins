@@ -275,6 +275,7 @@
 - 🟢 **[cc-suite (`xiaolai`)](https://github.com/xiaolai/cc-suite)** — Unified cross-agent synchronization plugin aligning single-source `AGENTS.md` rules, shared skills, mirrored hooks, and bidirectional task delegation across Claude Code, Codex CLI, and `agy` CLI. `Claude ↔ Codex ↔ agy`
 - 🟢 **[Antigravity Migrate Kit](https://github.com/sipki-tech/antigravity-migrate-kit)** — Sandbox-first Node.js toolkit porting Claude Code setups (`CLAUDE.md`, skills, subagents, hooks, MCP servers, permissions, and v2 plugins) to Antigravity (`agy 1.5.18+`) with secret redaction, 3-gate verification, and SHA-256 rollback. `Claude Code → agy · Skills + Subagents + CLI`
 - 🟢 **[IDE & AI Rules Sync](https://github.com/PrySky-Labs/settings-sync-ide)** — Zero-dependency (`MIT`), 100% local cross-harness instruction synchronizer (`AGENTS.md`, `.agents/AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `.cursorrules`, `Copilot`, `Cline`) with automatic `.bak` backups and local IDE profile migration. `Plugin + MCP + Skill + IDE Extension`
+- 🟢 **[Claude Code Compatibility (`antigravity-cc-compat`)](https://github.com/hokanosekai/antigravity-cc-compat)** — Automatically discovers and injects Claude Code project instructions (`CLAUDE.md`, `CLAUDE.local.md`, `.claude/CLAUDE.md`, and path-gated `.claude/rules/` Markdown files) into Antigravity sessions via native lifecycle hooks. `Cross-Platform · Hooks + Skill + Rules`
 
 ### ACP / MCP Servers & External Harness Providers
 
