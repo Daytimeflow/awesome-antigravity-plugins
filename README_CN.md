@@ -275,6 +275,7 @@
 - 🟢 **[cc-suite (`xiaolai`)](https://github.com/xiaolai/cc-suite)** — 跨智能体一体化同步与互调插件：在同一工程内共享单源 `AGENTS.md` 规则、技能库、镜像 Hooks 与 MCP 服务，打通 Claude Code、Codex CLI 与 `agy` CLI 双向派单。`Claude ↔ Codex ↔ agy`
 - 🟢 **[Antigravity Migrate Kit](https://github.com/sipki-tech/antigravity-migrate-kit)** — 沙箱优先的零依赖 Node.js 迁移工具包，将 Claude Code 配置（`CLAUDE.md`、技能、子代理、Hook、MCP 与插件）迁移至 Antigravity，内置凭据脱敏、三重校验与快照回滚。`Claude Code → agy · Skills + Subagents + CLI`
 - 🟢 **[IDE & AI Rules Sync](https://github.com/PrySky-Labs/settings-sync-ide)** — 零外部依赖（`MIT`）、100% 本地跨宿主指令规则同步器（`AGENTS.md`、`CLAUDE.md`、`GEMINI.md`、`.cursorrules`、`Copilot`、`Cline`），支持写前 `.bak` 自动备份与本地多 IDE 配置迁移。`Plugin + MCP + Skill + IDE Extension`
+- 🟢 **[Claude Code Sessions (`cc-socks-mcp`)](https://github.com/hokanosekai/cc-socks-mcp)** — 零依赖 Python 标准库 MCP 服务，通过原生 `cc-socks` Unix 套接字桥接活跃 Claude Code 终端与无头 `claude -p` 子代理，附带 SSE 自动唤醒侧栏（`ui/message`）与 `wait-inbox` 监听。`macOS / Linux · MCP App + MCP + Skill`
 
 ### ACP / MCP 服务端与外部宿主接入
 
