@@ -116,6 +116,7 @@
 - 🟢 **[Swarm Studio (`agy-hive-studio`)](https://github.com/pcchbdhwu/agy-hive-studio)** — Zero-dependency read-only `/swarm` MCP App (`aux_pane`, `global`, `inline`) pairing a WebGL2 Monet horizon stage with a 0-LLM Chinese progress digest, ETag delta polling, and 2 skills. `Cross-Platform · MCP App + Skills`
 - 🟢 **[Local HTML Preview (`local-html-preview`)](https://github.com/RickyL-2000/local-html-preview)** — Side-pane MCP App rendering any local HTML file and its relative CSS, JS, images, and Range-seekable WAV/FLAC/MP4 media over an isolated loopback server, with folder browsing, history, and one-click source jump. `Cross-Platform · MCP App + Skill + Rules`
 - 🟢 **[HTML Preview (`antigravity-html-preview`)](https://github.com/lzygogo/antigravity-html-preview)** — Zero-dependency local HTML live previewer in the Auxiliary Pane with sandboxed iframe rendering, native vector zoom, auto-reload on save, selection quoting, element picking for SVG/tables, and AI Q&A. `Aux Pane Sidecar + Skill + Rules`
+- 🟢 **[Video Annotator (`video-annotator`)](https://github.com/oldsixxiaolv/video-annotator)** — Zero-dependency frame-accurate video review workbench in the Auxiliary Pane: draw boxes/arrows on exact frames, send 1:1 ROI crops, 4-frame strips & pixel diffs via MCP, and A/B split-compare v1/v2 renders. `Cross-Platform · Aux Pane Sidecar + MCP + Hooks + Skill`
 
 ### Interface Suites & Step Experience
 
