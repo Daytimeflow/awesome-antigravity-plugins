@@ -116,6 +116,7 @@
 - 🟢 **[Swarm Studio (`agy-hive-studio`)](https://github.com/pcchbdhwu/agy-hive-studio)** — Zero-dependency read-only `/swarm` MCP App (`aux_pane`, `global`, `inline`) pairing a WebGL2 Monet horizon stage with a 0-LLM Chinese progress digest, ETag delta polling, and 2 skills. `Cross-Platform · MCP App + Skills`
 - 🟢 **[Local HTML Preview (`local-html-preview`)](https://github.com/RickyL-2000/local-html-preview)** — Side-pane MCP App rendering any local HTML file and its relative CSS, JS, images, and Range-seekable WAV/FLAC/MP4 media over an isolated loopback server, with folder browsing, history, and one-click source jump. `Cross-Platform · MCP App + Skill + Rules`
 - 🟢 **[HTML Preview (`antigravity-html-preview`)](https://github.com/lzygogo/antigravity-html-preview)** — Zero-dependency local HTML live previewer in the Auxiliary Pane with sandboxed iframe rendering, native vector zoom, auto-reload on save, selection quoting, element picking for SVG/tables, and AI Q&A. `Aux Pane Sidecar + Skill + Rules`
+- **[Beast Search (`bs`)](https://github.com/priaansh-gupta/beast-search)** - Native Rust stealth web search, BoringSSL fetch, QuickJS challenge solver, and 930-char MCP plugin (`plugin.json` + `skills/beast-search/SKILL.md`).
 
 ### Interface Suites & Step Experience
 
