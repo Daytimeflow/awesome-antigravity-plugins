@@ -116,7 +116,6 @@
 - 🟢 **[Swarm Studio (`agy-hive-studio`)](https://github.com/pcchbdhwu/agy-hive-studio)** — Zero-dependency read-only `/swarm` MCP App (`aux_pane`, `global`, `inline`) pairing a WebGL2 Monet horizon stage with a 0-LLM Chinese progress digest, ETag delta polling, and 2 skills. `Cross-Platform · MCP App + Skills`
 - 🟢 **[Local HTML Preview (`local-html-preview`)](https://github.com/RickyL-2000/local-html-preview)** — Side-pane MCP App rendering any local HTML file and its relative CSS, JS, images, and Range-seekable WAV/FLAC/MP4 media over an isolated loopback server, with folder browsing, history, and one-click source jump. `Cross-Platform · MCP App + Skill + Rules`
 - 🟢 **[HTML Preview (`antigravity-html-preview`)](https://github.com/lzygogo/antigravity-html-preview)** — Zero-dependency local HTML live previewer in the Auxiliary Pane with sandboxed iframe rendering, native vector zoom, auto-reload on save, selection quoting, element picking for SVG/tables, and AI Q&A. `Aux Pane Sidecar + Skill + Rules`
-- **[Beast Search (`bs`)](https://github.com/priaansh-gupta/beast-search)** - Native Rust stealth web search, BoringSSL fetch, QuickJS challenge solver, and 930-char MCP plugin (`plugin.json` + `skills/beast-search/SKILL.md`).
 
 ### Interface Suites & Step Experience
 
@@ -248,6 +247,7 @@
 - 🔵 **[Computer Use AGY](https://github.com/Jayanyixing/computer-use-agy)** — Open-source (MIT) macOS Computer Use MCP server and Antigravity plugin for desktop GUI interaction. `macOS · MCP + Skill`
 - 🔵 **[Antigravity Cua Driver](https://github.com/WeZZard/antigravity-cua-driver)** — Background native GUI automation plugin across macOS, Windows, and Linux powered by Cua Driver. `Cross-Platform GUI`
 - 🛡️ **[Firecrawl Antigravity Plugin](https://github.com/firecrawl/firecrawl-antigravity-plugin)** — Official Firecrawl plugin for clean web scraping, full-site crawling, and LLM-ready Markdown extraction. `Official · MCP + Skill`
+- 🟢 **[Beast Search (`bs`)](https://github.com/priaansh-gupta/beast-search)** — Dual-licensed (`MIT`/`Apache-2.0`) Rust stealth web search, BoringSSL fetch, QuickJS-NG challenge solver, HTML-to-Markdown extractor, and lean 2-tool MCP plugin (`plugin.json` + `SKILL.md`). `Rust · MCP + Skill + CLI`
 - 🔵 **[Multisim Lab Kit (`multisim-lab-kit`)](https://github.com/pcchbdhwu/multisim-lab-kit)** — NI Multisim 14.0–14.3 EE lab automation plugin combining a 93-to-3 non-deadlocking MCP discovery shell, `#32770` virtual oscilloscope Dual-Trace & Lissajous vision verification, and fail-closed Win32 focus leases. `Windows · MCP + Skill`
 - 🔵 **[Mint](https://github.com/mintdotgg/mint-antigravity-plugin)** — MIT-licensed plugin connecting Mint's hosted OAuth MCP to browse projects, retrieve completed GLB files, and generate 3D models from text or images. Generation consumes Mint Credits. `MCP`
 - 🟢 **[Podcast to Notion](https://github.com/JinghaoZhao/podcast-to-notion-skill)** — Local-first Apple Silicon podcast pipeline (Senko CoreML + MLX Qwen3-ASR, ~75× real-time, zero API keys) with Podwise-style EN-ZH bilingual Notion MCP sync. `macOS · Skill + Notion MCP`
