@@ -417,6 +417,7 @@
 - 🔵 **[AGY CLI Manager](https://github.com/zcop/agy-cli-manager)** — Multi-account manager for Antigravity CLI featuring quota-aware failover, switching policies, and automation hooks. `CLI + Hooks`
 - 🔵 **[AGY Auth](https://github.com/fikrilal/agy-auth)** — Multi-account switcher for Google Antigravity CLI and Desktop (`agy`). `CLI`
 - 🔵 **[agy-accounts](https://github.com/saumiktewari/antigravity-multi-account)** — Single-binary Rust CLI for switching Antigravity CLI accounts on macOS and Linux, with per-account plan and `5h`/weekly quota, quota-based rotation, and credentials kept in the OS keychain. `Rust CLI`
+- 🔵 **[agy-switcher](https://github.com/ParsifalC/agy-switcher)** — Pure-local Swift CLI for switching Google Antigravity Desktop 2.x accounts on macOS and Windows with zero network calls, non-revoking onboarding, native Keychain/DPAPI storage, transactional rollback, and PBKDF2+AES-256-GCM cross-device export/import. `Swift CLI`
 - 🟢 **[antigravity-nix](https://github.com/jacopone/antigravity-nix)** — Auto-updating, version-pinned Nix Flake and Home Manager overlay for Google Antigravity on Linux and macOS. `Nix Flake`
 - 🟢 **[antigravity-setup](https://github.com/jimmypeng-ai/antigravity-setup)** — Zero-dependency Python 3 read-only preflight CLI and Agent Skill for Google Antigravity setup, checking IPv4/IPv6 egress, TUN routes, endpoint env overrides, local caches, and official account/subscription status. `Python CLI + Skill`
 
