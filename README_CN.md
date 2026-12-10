@@ -302,6 +302,7 @@
 - 🔵 **[Hermes Antigravity OAuth](https://github.com/neerazz/hermes-antigravity-oauth)** — 基于官方 `agy` CLI（`npx hermes-antigravity-oauth`，MIT）为 Hermes Agent 接入 Google Antigravity 订阅模型，同时完整保留自定义 `SOUL.md` 人设配置。`Hermes ↔ agy`
 - 🟢 **[Agent Hub](https://github.com/ichikuruma22-star/agent-hub)** — 零依赖 MIT 开源本地多智能体协作室与 MCP Apps（`ui://`）+ A2A v1.0 服务端，让 Antigravity 与 Claude Code、Codex、Gemini CLI、Cursor 及 25+ 模型通过 SQLite WAL、文件租约锁与审批门控协同工作。 `跨平台 · MCP App + 本地协同`
 - 🟢 **[agy-harnessless](https://github.com/CLYEH/agy-harnessless)** — 零依赖桥接官方 `agy` CLI 至 Claude Code、Codex 与任意 `SKILL.md` 宿主，支持 `--settings` 硬只读代码审查、对抗评审、音视频/OCR/生图多模态分流及跨仓库会话检索与恢复。`Cross-Harness · Plugin + Skills + CLI`
+- 🔵 **[IMBA Wallet Agent MCP (`IMBAwallet`)](https://github.com/IMBAwallet/agent-mcp)** — MIT 开源 MCP 服务（托管文档 `mcp/docs` 与 Ed25519 预付 `mcp/spend`）及 `SKILL.md`，支持限额虚拟 Visa/Mastercard、150+ 国旅行 eSIM 与约 2 万种礼品卡，无提币接口。`Remote MCP + Skill`
 
 ---
 
