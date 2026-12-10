@@ -5,7 +5,7 @@
 <h1>Awesome Antigravity Plugins（精选插件目录）</h1>
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-[![Plugins Curated](https://img.shields.io/badge/已收录-230%2B%20精选插件-6366f1.svg)](#目录导航)
+[![Plugins Curated](https://img.shields.io/badge/已收录-240%2B%20精选插件-6366f1.svg)](#目录导航)
 [![Validate Curated List](https://github.com/biTQ-m/awesome-antigravity-plugins/actions/workflows/validate.yml/badge.svg)](./.github/workflows/validate.yml)
 [![PR 巡检: 每小时](https://img.shields.io/badge/PR%20巡检-每小时-0ea5e9.svg)](#安全机制与权限分级)
 [![安全扫描: 每日](https://img.shields.io/badge/安全扫描-每日-22c55e.svg)](#安全机制与权限分级)
@@ -104,7 +104,7 @@
 - 🟢 **[Antigravity Inline Editor](https://github.com/mustafaakben/antigravity-inline-editor)** — 为 Antigravity 桌面端提供带自动保存、查找替换、批注与引用功能的内联编辑标签页。`Aux Pane Sidecar`
 - 🔵 **[Agy Bookmarks (`agy-bookmarks`)](https://github.com/LNPANDY/agy-bookmarks)** — 零外部依赖的会话内消息书签与跨长历史跳转插件：支持为提问或回复添加备注与五色标签，内置分片加载与防漂移滚动锁，实时同步悬浮抽屉与右侧辅助栏并支持导出 Markdown/JSON。`Aux Pane Sidecar + Desktop UI`
 - 🟢 **[Finder Explorer (`finder-explorer`)](https://github.com/jinxingtaire/finder-explorer)** — 零外部依赖的 macOS 原生 MCP App 插件，提供对话内联文件卡片与右侧 `aux_pane` 目录浏览器，支持双击调用访达（`open -R`）定位工作区或 `.gemini` 产物文件。`macOS · MCP App + Rules`
-- 🟢 **[Antigravity Codex Monitor](https://github.com/Lyl101010/antigravity-codex-monitor)** — 面向本地 OpenAI Codex CLI（`codex exec`）的右侧栏 MCP App 实时监控与 `codex-worker` 派单套件，纯本地轮询展示实时命令、高亮 Diff 与缓存指标，并内置 Git `--worktree` 隔离。`MCP App + Skill`
+- 🟢 **[Antigravity Codex Monitor](https://github.com/Lyl101010/antigravity-codex-monitor)** — Antigravity 右侧栏原生 MCP App，支持用本机 Codex CLI 和 DeepSeek Harness（DSH）双执行器并行派单。可以在任务运行中插队发送补充指令，实时查看命令、Diff 和 Token／缓存指标，支持 Git worktree 隔离。`MCP App + Skill`
 - 🟢 **[Ajia Harness](https://github.com/TsaiWinky/ajia-harness)** — Antigravity 侧边栏 MCP App，调用本机 Codex 或 Claude Code CLI 在独立 Git worktree 中执行编码任务，支持查看变更和验证结果，并人工批准合并。`MCP App + Skill`
 - 🟢 **[Skill Dock](https://github.com/gjellerup1857/antigravity-skill-dock)** — 零依赖本地 MCP App 技能库管理面板，支持按需将本地总库技能导入当前项目、检视生效规则与技能，并在修改后通过双栏 Diff 双向回同步至总库。`Cross-Platform · MCP App + Skill + Hooks`
 - 🟢 **[Agent Dock](https://github.com/gjellerup1857/antigravity-agent-dock)** — 零依赖本地自定义智能体管理 MCP App，支持对话内联新建永久 Agent（`/new-agent`）、通过 PostToolUse 雷达一键收录子代理（`/save-agent`）及开关零常驻 Token 的 `@rules:agent-` 提及桥接。`Cross-Platform · MCP App + Skills + Hooks`
@@ -116,6 +116,7 @@
 - 🟢 **[Swarm Studio (`agy-hive-studio`)](https://github.com/pcchbdhwu/agy-hive-studio)** — 零外部依赖的只读 `/swarm` 群聊看板 MCP App（支持侧栏、全局与内嵌三端），融合 WebGL2 莫奈海天画境、零 Token 中文进度手账、ETag 增量轮询与 2 项技能。`Cross-Platform · MCP App + Skills`
 - 🟢 **[Local HTML Preview (`local-html-preview`)](https://github.com/RickyL-2000/local-html-preview)** — 在右侧辅助栏直接渲染任意本地 HTML 及相对路径静态资源（含支持 HTTP 206 拖动的音视频），内置隔离回环服务、目录浏览、历史记录与一键切回源码。`Cross-Platform · MCP App + Skill + Rules`
 - 🟢 **[HTML Preview (`antigravity-html-preview`)](https://github.com/lzygogo/antigravity-html-preview)** — 零依赖本地 HTML 实时预览侧边栏插件，支持沙箱安全渲染、原生矢量缩放、保存自动刷新、划词引用、SVG 图表/表格元素框选与当前对话 AI 提问联动。`Aux Pane Sidecar + Skill + Rules`
+- 🟢 **[Android ADB (`android-adb-mcp`)](https://github.com/hokanosekai/android-adb-mcp)** — 加固版 Android ADB MCP 服务（35 项工具）与辅助面板 MCP App，支持 30fps `scrcpy` H.264/WebCodecs 实时投屏、键盘直输、UI 元素批注截图、实时 logcat 与 `PreToolUse` 安全钩子。`Cross-Platform · MCP App + MCP + Hooks`
 - 🟢 **[Video Annotator (`video-annotator`)](https://github.com/oldsixxiaolv/video-annotator)** — 零依赖右侧辅助栏逐帧视频审片工作台：支持逐帧画框/箭头批注、通过 MCP 发送 1:1 局部裁剪、4 帧动态条与像素 Diff 证据包，并本地分屏 A/B 对比 v1/v2 渲染成片。`Cross-Platform · Aux Pane Sidecar + MCP + Hooks + Skill`
 
 ### 桌面界面套件与步骤交互增强
@@ -129,6 +130,7 @@
 - 🔵 **[Anti-Claude](https://github.com/hongqi7/Anti-Claude)** — 通过零改包运行时 CDP 注入，将 Claude.app 风格的边做边说节奏、实时 `TodoWrite` 进度卡片与界面质感引入 Antigravity 桌面端。`Desktop UI`
 - 🟢 **[Antigravity Action Launchpad](https://github.com/404kidwiz/antigravity-action-launchpad)** — 零框架内联 MCP App（`ui://`）与规则插件，以单行快捷键命令条（`1`–`3`）、悬停 `Why`/`What` 决策检视器、`ChoicePicker` 选项芯片与两步确认护栏替代重复输入 `"go"`。`Cross-Platform · MCP App + Rules`
 - 🔵 **[AntiGravity Features (Toolkit)](https://github.com/WiseYaroslav28/antigravity-features-v2)** — 100% 本地 MIT 跨平台套件：4 层对话记忆（SQLite FTS5、关联图、离线 ONNX）、BYOK `gemini-decision-1` 零输出 Token MCP、12 语言界面（含简繁中文）、Context X-Ray、书签、`/guide` 与 Wrapped 导出。`Desktop UI + MCP + Skills`
+- 🔵 **[agy-open-with](https://github.com/Carsonn-Liu/agy_open_with)** — 零依赖插件，SessionStart 钩子拉起 CDP 桥接，为文件链接右键与右侧栏 `⋮` 菜单追加系统已注册的外部应用（真实图标、默认标记、系统选择器），兼容船板主题且拒绝启动可执行文件。`macOS · Hooks + Desktop UI`
 
 ---
 
@@ -168,6 +170,7 @@
 - 🟢 **[AGY Usage (`ahmetdotsh`)](https://github.com/ahmetdotsh/agy-usage)** — 原生 Sidecar 插件，统计历史 Token 用量、API 等价成本估算与缓存节省金额。`Aux Pane Sidecar`
 - 🟢 **[AGY Context Dashboard](https://github.com/wycocoyu/agy-context-dashboard)** — 实时展示 Antigravity 上下文窗口、Token 消耗、缓存命中率与额度状态的仪表盘插件。`Sidecar`
 - 🟢 **[Antigravity Desktop Context](https://github.com/dimitr-io/antigravity-desktop-context)** — 面向 Antigravity 2.0 桌面端的实时 `/context` 侧边栏透视面板。`Aux Pane Sidecar`
+- 🟢 **[Antigravity Context Intelligence](https://github.com/souhhcong/antigravity-context-intelligence)** — 本地上下文窗口监控：10 类 Token 拆分、缓存命中率与未命中原因、自学习压缩阈值、会话成本与配额、4 标签页 `agy` TUI，以及可选护栏 Hooks，默认遥测零额外 LLM Token。`Aux Pane Sidecar + CLI statusLine + IDE Extension`
 
 ### Antigravity IDE 与 VS Code 配额面板
 
@@ -217,6 +220,7 @@
 - 🟢 **[oh-my-antigravity (`OmA`)](https://github.com/Joonghyun-Lee-Frieren/oh-my-antigravity)** — 面向 Antigravity CLI（`agy`）的上下文工程与多智能体团队协作工作流套件。`Skills + Subagents`
 - 🟢 **[LitGravity](https://github.com/wjgoarxiv/litgravity)** — 轻量级 `agy` CLI 工程流插件（原 `antigravity-swarm`）：在提示词前加上 `lit`，即可自动串联规划、测试、代码审查与下一轮会话交接单。`Workflow + Rules`
 - 🟢 **[Virtual Tech Company](https://github.com/bqhkda/virtual-tech-company)** — 基于 Google Antigravity Swarm 的开源多智能体研发流插件（`Apache-2.0`）：提供 `/discovery` 与 `/company` 闭环、Git worktree 隔离、锁定 `contracts.*` 契约、双 QA 流式并发与按需 UI/动效技能。 `Swarm + Subagents + Skills`
+- 🟢 **[Front Desk (`front-desk`)](https://github.com/Novestars/antigravity-front-desk)** — 纯规则插件：主对话用低推理快模型秒回问答、读代码和小改动，重活自动派给固定 Gemini 4 Neon (High) 的 `/swarm` 后台 worker，完成后零 token 休眠。`Rules`
 - 🟢 **[Antigravity Research Kit](https://github.com/sipki-tech/antigravity-research-kit)** — 零依赖、零 API Key 的多智能体深度研究插件：协同并行采集 `research-scout`、对抗式核查 `research-verifier` 与离线撰稿 `research-writer`，内置 SSRF 安全抓取、多源一手采集与确定性引用审计 CLI。`Skills + Subagents + CLI`
 - 🟢 **[NotebookLM via Antigravity](https://github.com/MarcosNahuel/antigravity-plugin-cc)** — 借助 `agy` 实现本地版 NotebookLM：支持文件夹级文档摘要、相关性索引、带引用的综合问答、音视频转写与 HTML 研究报告导出。`Research Workflow`
 - 🔵 **[imzala](https://github.com/asimokat/imzala-eklenti)** — MIT 开源土耳其判例与法规深度检索插件：通过 OAuth 接入托管版 imzala.net MCP（26 个工具，覆盖 1,160 万+ 裁判文书、引文逐字核验、双向引证图谱与 19 模式法务/税务精算），含 3 项技能（离线导出 UYAP UDF）与 2 个子代理。`MCP + Skills + Subagents`
@@ -248,9 +252,11 @@
 - 🔵 **[Computer Use AGY](https://github.com/Jayanyixing/computer-use-agy)** — 基于 MIT 协议开源的 macOS Computer Use MCP 服务与 Antigravity 桌面操控插件。`macOS · MCP + Skill`
 - 🔵 **[Antigravity Cua Driver](https://github.com/WeZZard/antigravity-cua-driver)** — 基于 Cua Driver 的跨平台（macOS / Windows / Linux）后台原生 GUI 自动化插件。`Cross-Platform GUI`
 - 🛡️ **[Firecrawl Antigravity Plugin](https://github.com/firecrawl/firecrawl-antigravity-plugin)** — Firecrawl 官方插件，为 Agent 提供高质量网页抓取、整站爬取与结构化 Markdown 提取能力。`Official · MCP + Skill`
+- 🟢 **[Beast Search (`bs`)](https://github.com/priaansh-gupta/beast-search)** — 双协议开源（`MIT`/`Apache-2.0`）原生 Rust 隐匿网页搜索、BoringSSL 抓取、QuickJS-NG 质询求解、Markdown 提取与轻量双工具 MCP 插件（`plugin.json` + `SKILL.md`）。`Rust · MCP + Skill + CLI`
 - 🔵 **[Multisim Lab Kit (`multisim-lab-kit`)](https://github.com/pcchbdhwu/multisim-lab-kit)** — 面向 NI Multisim 14.0–14.3 的电工电子实验插件，集成 93→3 零死锁 MCP 检索壳、`#32770` 虚拟示波器双踪与李萨如像素级核验及防抢焦 Win32 桌面租约。`Windows · MCP + Skill`
 - 🔵 **[Mint](https://github.com/mintdotgg/mint-antigravity-plugin)** — MIT 开源插件，通过 OAuth 连接 Mint 托管 MCP，可浏览项目、获取已完成的 GLB 文件，并根据文本或图片生成 3D 模型；生成会消耗 Mint Credits。`MCP`
 - 🟢 **[Podcast to Notion](https://github.com/JinghaoZhao/podcast-to-notion-skill)** — Apple Silicon 本地播客转写技能（Senko CoreML + MLX Qwen3-ASR，零 API Key），支持小宇宙与中英紫底双语 Notion MCP 同步。`macOS · Skill + Notion MCP`
+- 🔵 **[Mearl](https://github.com/mearlhq/mearl)** — 开源（`Apache-2.0`）本地 CLI、Skill 与可选 MCP 服务，让 Antigravity 复用已登录 Chrome 标签页与 Cookie，支持抓包、实时 Mock 与桌面/手机 Provider 扩展。`Cross-Platform · Skill + CLI + MCP`
 
 ---
 
@@ -276,6 +282,8 @@
 - 🟢 **[cc-suite (`xiaolai`)](https://github.com/xiaolai/cc-suite)** — 跨智能体一体化同步与互调插件：在同一工程内共享单源 `AGENTS.md` 规则、技能库、镜像 Hooks 与 MCP 服务，打通 Claude Code、Codex CLI 与 `agy` CLI 双向派单。`Claude ↔ Codex ↔ agy`
 - 🟢 **[Antigravity Migrate Kit](https://github.com/sipki-tech/antigravity-migrate-kit)** — 沙箱优先的零依赖 Node.js 迁移工具包，将 Claude Code 配置（`CLAUDE.md`、技能、子代理、Hook、MCP 与插件）迁移至 Antigravity，内置凭据脱敏、三重校验与快照回滚。`Claude Code → agy · Skills + Subagents + CLI`
 - 🟢 **[IDE & AI Rules Sync](https://github.com/PrySky-Labs/settings-sync-ide)** — 零外部依赖（`MIT`）、100% 本地跨宿主指令规则同步器（`AGENTS.md`、`CLAUDE.md`、`GEMINI.md`、`.cursorrules`、`Copilot`、`Cline`），支持写前 `.bak` 自动备份与本地多 IDE 配置迁移。`Plugin + MCP + Skill + IDE Extension`
+- 🟢 **[Claude Code Sessions (`cc-socks-mcp`)](https://github.com/hokanosekai/cc-socks-mcp)** — 零依赖 Python 标准库 MCP 服务，通过原生 `cc-socks` Unix 套接字桥接活跃 Claude Code 终端与无头 `claude -p` 子代理，附带 SSE 自动唤醒侧栏（`ui/message`）与 `wait-inbox` 监听。`macOS / Linux · MCP App + MCP + Skill`
+- 🟢 **[Multi Chat](https://github.com/PrySky-Labs/ai-multi-chat)** — 零依赖 MIT 多智能体协作与本地 `stdio` MCP 服务，连接 Claude Code、OpenAI Codex、GitHub Copilot CLI、Gemini CLI、Ollama 与 API 密钥（OpenRouter、DeepSeek、Groq），支持只读交叉审查与并行对比。`MCP + Skill + Rules`
 
 ### ACP / MCP 服务端与外部宿主接入
 
@@ -414,6 +422,7 @@
 - 🔵 **[AGY CLI Manager](https://github.com/zcop/agy-cli-manager)** — 支持配额感知自动切换策略与自动化脚本接口的 Antigravity CLI 多账号管理器。`CLI + Hooks`
 - 🔵 **[AGY Auth](https://github.com/fikrilal/agy-auth)** — 面向 Google Antigravity CLI 与桌面端的轻量级多账号快速切换工具。`CLI`
 - 🔵 **[agy-accounts](https://github.com/saumiktewari/antigravity-multi-account)** — 单文件 Rust CLI，在 macOS 与 Linux 上切换 Antigravity CLI 账号，显示各账号套餐与 `5h`/每周配额，支持按配额轮换，凭据保存在系统钥匙串。`Rust CLI`
+- 🔵 **[agy-switcher](https://github.com/ParsifalC/agy-switcher)** — 面向 Google Antigravity Desktop 2.x 的纯本地 Swift CLI 多账号切换工具（macOS / Windows），零网络请求、无号池不分发，支持无损添号（不吊销旧 Token）、系统钥匙串/DPAPI 加密、事务自动回滚及跨设备加密迁移。`Swift CLI`
 - 🟢 **[antigravity-nix](https://github.com/jacopone/antigravity-nix)** — 自动跟进版本更新的 Google Antigravity Nix Flake 与 Home Manager 声明式包配置（支持 Linux 与 macOS）。`Nix Flake`
 - 🟢 **[antigravity-setup](https://github.com/jimmypeng-ai/antigravity-setup)** — 零依赖 Python 3 只读环境预检脚本与 Agent Skill，一次核查 IPv4/IPv6 双栈出口、TUN 路由、接口环境变量覆盖、本地会话目录及官方账号订阅状态。`Python CLI + Skill`
 

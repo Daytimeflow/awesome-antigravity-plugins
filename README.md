@@ -5,7 +5,7 @@
 <h1>Awesome Antigravity Plugins</h1>
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-[![Plugins Curated](https://img.shields.io/badge/curated-230%2B%20plugins-6366f1.svg)](#contents)
+[![Plugins Curated](https://img.shields.io/badge/curated-240%2B%20plugins-6366f1.svg)](#contents)
 [![Validate Curated List](https://github.com/biTQ-m/awesome-antigravity-plugins/actions/workflows/validate.yml/badge.svg)](./.github/workflows/validate.yml)
 [![PR Triage: Hourly](https://img.shields.io/badge/PR%20triage-hourly-0ea5e9.svg)](#security--trust-tiers)
 [![Security Scan: Daily](https://img.shields.io/badge/security%20scan-daily-22c55e.svg)](#security--trust-tiers)
@@ -104,7 +104,7 @@
 - 🟢 **[Antigravity Inline Editor](https://github.com/mustafaakben/antigravity-inline-editor)** — Unofficial inline Edits tab for Antigravity Desktop with autosave, find & replace, comment, and quote actions. `Aux Pane Sidecar`
 - 🔵 **[Agy Bookmarks (`agy-bookmarks`)](https://github.com/LNPANDY/agy-bookmarks)** — Zero-dependency message bookmarking and jump-to-turn plugin for Antigravity 2.0 Desktop: star prompts or replies with notes and color tags, jump across long histories with scroll-drift lock, sync between floating drawer and Aux Pane, and export Markdown/JSON. `Aux Pane Sidecar + Desktop UI`
 - 🟢 **[Finder Explorer (`finder-explorer`)](https://github.com/jinxingtaire/finder-explorer)** — Zero-dependency macOS MCP App plugin rendering interactive inline file cards and an `aux_pane` directory browser that reveals workspace or `.gemini` artifact files directly in Finder (`open -R`) on double-click. `macOS · MCP App + Rules`
-- 🟢 **[Antigravity Codex Monitor](https://github.com/Lyl101010/antigravity-codex-monitor)** — Native MCP App right-pane Mission Control monitor and `codex-worker` delegation bundle for local OpenAI Codex CLI (`codex exec`), streaming live commands, syntax-colored diffs, and token/cache metrics with Git `--worktree` isolation. `MCP App + Skill`
+- 🟢 **[Antigravity Codex Monitor](https://github.com/Lyl101010/antigravity-codex-monitor)** — Native MCP App in the Antigravity side pane. Dispatch tasks in parallel to local Codex CLI and DeepSeek Harness (DSH), send follow-up instructions mid-run, and view live commands, diffs, and token/cache metrics. Supports Git worktree isolation. `MCP App + Skill`
 - 🟢 **[Ajia Harness](https://github.com/TsaiWinky/ajia-harness)** — Antigravity side-pane MCP App for delegating coding to local Codex or Claude Code CLIs in separate Git worktrees, inspecting diffs and verification results, and approving merges. `MCP App + Skill`
 - 🟢 **[Skill Dock](https://github.com/gjellerup1857/antigravity-skill-dock)** — Zero-dependency MCP App panel for browsing a local master skill library, loading skills into the current project on demand, and syncing modified skills back with side-by-side diffs. `Cross-Platform · MCP App + Skill + Hooks`
 - 🟢 **[Agent Dock](https://github.com/gjellerup1857/antigravity-agent-dock)** — Zero-dependency MCP App for creating permanent custom agents inline (`/new-agent`), capturing live or recent subagents via PostToolUse radar (`/save-agent`), and toggling zero-token `@rules:agent-` mention bridges. `Cross-Platform · MCP App + Skills + Hooks`
@@ -116,6 +116,7 @@
 - 🟢 **[Swarm Studio (`agy-hive-studio`)](https://github.com/pcchbdhwu/agy-hive-studio)** — Zero-dependency read-only `/swarm` MCP App (`aux_pane`, `global`, `inline`) pairing a WebGL2 Monet horizon stage with a 0-LLM Chinese progress digest, ETag delta polling, and 2 skills. `Cross-Platform · MCP App + Skills`
 - 🟢 **[Local HTML Preview (`local-html-preview`)](https://github.com/RickyL-2000/local-html-preview)** — Side-pane MCP App rendering any local HTML file and its relative CSS, JS, images, and Range-seekable WAV/FLAC/MP4 media over an isolated loopback server, with folder browsing, history, and one-click source jump. `Cross-Platform · MCP App + Skill + Rules`
 - 🟢 **[HTML Preview (`antigravity-html-preview`)](https://github.com/lzygogo/antigravity-html-preview)** — Zero-dependency local HTML live previewer in the Auxiliary Pane with sandboxed iframe rendering, native vector zoom, auto-reload on save, selection quoting, element picking for SVG/tables, and AI Q&A. `Aux Pane Sidecar + Skill + Rules`
+- 🟢 **[Android ADB (`android-adb-mcp`)](https://github.com/hokanosekai/android-adb-mcp)** — Hardened Android ADB MCP server (35 tools) and Auxiliary Pane MCP App with 30fps live `scrcpy` H.264/WebCodecs mirroring, direct keyboard typing, Figma-style UI element comments, live logcat, and a `PreToolUse` safety hook. `Cross-Platform · MCP App + MCP + Hooks`
 - 🟢 **[Video Annotator (`video-annotator`)](https://github.com/oldsixxiaolv/video-annotator)** — Zero-dependency frame-accurate video review workbench in the Auxiliary Pane: draw boxes/arrows on exact frames, send 1:1 ROI crops, 4-frame strips & pixel diffs via MCP, and A/B split-compare v1/v2 renders. `Cross-Platform · Aux Pane Sidecar + MCP + Hooks + Skill`
 
 ### Interface Suites & Step Experience
@@ -129,6 +130,7 @@
 - 🔵 **[Anti-Claude](https://github.com/hongqi7/Anti-Claude)** — Brings Claude.app-inspired interleaved step narration, live `TodoWrite` progress cards, and desktop UI rhythm to Antigravity Desktop via zero-patch runtime CDP injection. `Desktop UI`
 - 🟢 **[Antigravity Action Launchpad](https://github.com/404kidwiz/antigravity-action-launchpad)** — Zero-framework inline MCP App (`ui://`) and rules plugin replacing repetitive `"go"` replies with keyboard command pills (`1`–`3`), a hover `Why`/`What` Decision Inspector, `ChoicePicker` chips, and two-step confirmation guardrails. `Cross-Platform · MCP App + Rules`
 - 🔵 **[AntiGravity Features (Toolkit)](https://github.com/WiseYaroslav28/antigravity-features-v2)** — 100% local MIT suite (Win/macOS/Linux): 4-layer chat memory (SQLite FTS5, relation graph, offline ONNX), 0-output-token BYOK `gemini-decision-1` MCP, 12-language UI, Context X-Ray, bookmarks, `/guide`, and Wrapped PNG exports. `Desktop UI + MCP + Skills`
+- 🔵 **[agy-open-with](https://github.com/Carsonn-Liu/agy_open_with)** — Zero-dependency plugin whose SessionStart hook runs a CDP bridge that adds OS-registered desktop apps (real icons, default badge, system picker) to file-link right-click and side-pane `⋮` menus, with or without Chuanban; executables are refused. `macOS · Hooks + Desktop UI`
 
 ---
 
@@ -168,6 +170,7 @@
 - 🟢 **[AGY Usage (`ahmetdotsh`)](https://github.com/ahmetdotsh/agy-usage)** — Native sidecar plugin for token usage analytics, API-equivalent cost estimation, and prompt cache savings. `Aux Pane Sidecar`
 - 🟢 **[AGY Context Dashboard](https://github.com/wycocoyu/agy-context-dashboard)** — Real-time context window, token usage, cache hit rate, and quota dashboard for Antigravity. `Sidecar`
 - 🟢 **[Antigravity Desktop Context](https://github.com/dimitr-io/antigravity-desktop-context)** — Live `/context` side panel inspector for the Antigravity 2.0 desktop app. `Aux Pane Sidecar`
+- 🟢 **[Antigravity Context Intelligence](https://github.com/souhhcong/antigravity-context-intelligence)** — Local context window monitor with a 10-category token breakdown, cache hit rate and miss causes, learned compaction thresholds, session cost and quota, a 4-tab `agy` TUI, and opt-in guardrail hooks, using 0 extra LLM tokens. `Aux Pane Sidecar + CLI statusLine + IDE Extension`
 
 ### Antigravity IDE & VS Code Quota Panels
 
@@ -217,6 +220,7 @@
 - 🟢 **[oh-my-antigravity (`OmA`)](https://github.com/Joonghyun-Lee-Frieren/oh-my-antigravity)** — Context-engineering multi-agent team workflow pack for Antigravity CLI (`agy`). `Skills + Subagents`
 - 🟢 **[LitGravity](https://github.com/wjgoarxiv/litgravity)** — Lightweight `agy` CLI workflow plugin (formerly `antigravity-swarm`): add `lit` to a prompt to trigger a planned, tested, reviewed execution cycle with automatic next-session handoff notes. `Workflow + Rules`
 - 🟢 **[Virtual Tech Company](https://github.com/bqhkda/virtual-tech-company)** — Multi-agent software studio plugin (`Apache-2.0`) with `/discovery`, `/company` Swarm workflows, isolated git worktrees, locked `contracts.*`, Dual-QA streaming, `max_retries: 2` circuit breaker, and lazy-loaded UI/motion skills. `Swarm + Subagents + Skills`
+- 🟢 **[Front Desk (`front-desk`)](https://github.com/Novestars/antigravity-front-desk)** — Rules-only plugin that keeps the main chat on a fast low-effort model for Q&A, code reading and small edits, and hands heavy multi-file work to `/swarm` workers pinned to Gemini 4 Neon (High) that sleep at zero token cost when done. `Rules`
 - 🟢 **[Antigravity Research Kit](https://github.com/sipki-tech/antigravity-research-kit)** — Zero-API-key multi-agent deep research plugin coordinating parallel `research-scout` workers, a Red-Team `research-verifier`, an offline `research-writer`, and a Node.js CLI for SSRF-safe fetching, primary-source collection, and deterministic citation audits. `Skills + Subagents + CLI`
 - 🟢 **[NotebookLM via Antigravity](https://github.com/MarcosNahuel/antigravity-plugin-cc)** — Turns local document folders into per-doc summaries, relevance indexes, cited syntheses, audio/video transcripts, and HTML research reports via `agy`. `Research Workflow`
 - 🔵 **[imzala](https://github.com/asimokat/imzala-eklenti)** — MIT-licensed Turkish legal research plugin connecting the hosted imzala.net OAuth MCP server (26 tools across 11.6M+ decisions, verbatim quote/citation audits, citation graphs, and 19-mode legal/tax math) with 3 skills (offline UYAP UDF export) and 2 subagents. `MCP + Skills + Subagents`
@@ -248,9 +252,11 @@
 - 🔵 **[Computer Use AGY](https://github.com/Jayanyixing/computer-use-agy)** — Open-source (MIT) macOS Computer Use MCP server and Antigravity plugin for desktop GUI interaction. `macOS · MCP + Skill`
 - 🔵 **[Antigravity Cua Driver](https://github.com/WeZZard/antigravity-cua-driver)** — Background native GUI automation plugin across macOS, Windows, and Linux powered by Cua Driver. `Cross-Platform GUI`
 - 🛡️ **[Firecrawl Antigravity Plugin](https://github.com/firecrawl/firecrawl-antigravity-plugin)** — Official Firecrawl plugin for clean web scraping, full-site crawling, and LLM-ready Markdown extraction. `Official · MCP + Skill`
+- 🟢 **[Beast Search (`bs`)](https://github.com/priaansh-gupta/beast-search)** — Dual-licensed (`MIT`/`Apache-2.0`) Rust stealth web search, BoringSSL fetch, QuickJS-NG challenge solver, HTML-to-Markdown extractor, and lean 2-tool MCP plugin (`plugin.json` + `SKILL.md`). `Rust · MCP + Skill + CLI`
 - 🔵 **[Multisim Lab Kit (`multisim-lab-kit`)](https://github.com/pcchbdhwu/multisim-lab-kit)** — NI Multisim 14.0–14.3 EE lab automation plugin combining a 93-to-3 non-deadlocking MCP discovery shell, `#32770` virtual oscilloscope Dual-Trace & Lissajous vision verification, and fail-closed Win32 focus leases. `Windows · MCP + Skill`
 - 🔵 **[Mint](https://github.com/mintdotgg/mint-antigravity-plugin)** — MIT-licensed plugin connecting Mint's hosted OAuth MCP to browse projects, retrieve completed GLB files, and generate 3D models from text or images. Generation consumes Mint Credits. `MCP`
 - 🟢 **[Podcast to Notion](https://github.com/JinghaoZhao/podcast-to-notion-skill)** — Local-first Apple Silicon podcast pipeline (Senko CoreML + MLX Qwen3-ASR, ~75× real-time, zero API keys) with Podwise-style EN-ZH bilingual Notion MCP sync. `macOS · Skill + Notion MCP`
+- 🔵 **[Mearl](https://github.com/mearlhq/mearl)** — Open-source (`Apache-2.0`) local CLI, Skill, and optional MCP server letting Antigravity reuse signed-in Chrome tabs/cookies (extension or CDP), live-mock APIs, and control desktop apps and phones via providers. `Cross-Platform · Skill + CLI + MCP`
 
 ---
 
@@ -276,6 +282,8 @@
 - 🟢 **[cc-suite (`xiaolai`)](https://github.com/xiaolai/cc-suite)** — Unified cross-agent synchronization plugin aligning single-source `AGENTS.md` rules, shared skills, mirrored hooks, and bidirectional task delegation across Claude Code, Codex CLI, and `agy` CLI. `Claude ↔ Codex ↔ agy`
 - 🟢 **[Antigravity Migrate Kit](https://github.com/sipki-tech/antigravity-migrate-kit)** — Sandbox-first Node.js toolkit porting Claude Code setups (`CLAUDE.md`, skills, subagents, hooks, MCP servers, permissions, and v2 plugins) to Antigravity (`agy 1.5.18+`) with secret redaction, 3-gate verification, and SHA-256 rollback. `Claude Code → agy · Skills + Subagents + CLI`
 - 🟢 **[IDE & AI Rules Sync](https://github.com/PrySky-Labs/settings-sync-ide)** — Zero-dependency (`MIT`), 100% local cross-harness instruction synchronizer (`AGENTS.md`, `.agents/AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `.cursorrules`, `Copilot`, `Cline`) with automatic `.bak` backups and local IDE profile migration. `Plugin + MCP + Skill + IDE Extension`
+- 🟢 **[Claude Code Sessions (`cc-socks-mcp`)](https://github.com/hokanosekai/cc-socks-mcp)** — Zero-dependency Python stdlib MCP server bridging live Claude Code terminals over native `cc-socks` peer Unix sockets and headless `claude -p` subagents, with an Auto-wake MCP App side panel (`ui/message` SSE push) and a `wait-inbox` watcher. `macOS / Linux · MCP App + MCP + Skill`
+- 🟢 **[Multi Chat](https://github.com/PrySky-Labs/ai-multi-chat)** — Zero-dependency MIT multi-agent workflow & `stdio` MCP server bridging local Claude Code, OpenAI Codex, GitHub Copilot CLI, Gemini CLI, Ollama & API keys (OpenRouter, DeepSeek, Groq) for read-only cross-review & comparison. `MCP + Skill + Rules`
 
 ### ACP / MCP Servers & External Harness Providers
 
@@ -414,6 +422,7 @@
 - 🔵 **[AGY CLI Manager](https://github.com/zcop/agy-cli-manager)** — Multi-account manager for Antigravity CLI featuring quota-aware failover, switching policies, and automation hooks. `CLI + Hooks`
 - 🔵 **[AGY Auth](https://github.com/fikrilal/agy-auth)** — Multi-account switcher for Google Antigravity CLI and Desktop (`agy`). `CLI`
 - 🔵 **[agy-accounts](https://github.com/saumiktewari/antigravity-multi-account)** — Single-binary Rust CLI for switching Antigravity CLI accounts on macOS and Linux, with per-account plan and `5h`/weekly quota, quota-based rotation, and credentials kept in the OS keychain. `Rust CLI`
+- 🔵 **[agy-switcher](https://github.com/ParsifalC/agy-switcher)** — Pure-local Swift CLI for switching Google Antigravity Desktop 2.x accounts on macOS and Windows with zero network calls, non-revoking onboarding, native Keychain/DPAPI storage, transactional rollback, and PBKDF2+AES-256-GCM cross-device export/import. `Swift CLI`
 - 🟢 **[antigravity-nix](https://github.com/jacopone/antigravity-nix)** — Auto-updating, version-pinned Nix Flake and Home Manager overlay for Google Antigravity on Linux and macOS. `Nix Flake`
 - 🟢 **[antigravity-setup](https://github.com/jimmypeng-ai/antigravity-setup)** — Zero-dependency Python 3 read-only preflight CLI and Agent Skill for Google Antigravity setup, checking IPv4/IPv6 egress, TUN routes, endpoint env overrides, local caches, and official account/subscription status. `Python CLI + Skill`
 
