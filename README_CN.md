@@ -105,10 +105,12 @@
 - 🔵 **[Agy Bookmarks (`agy-bookmarks`)](https://github.com/LNPANDY/agy-bookmarks)** — 零外部依赖的会话内消息书签与跨长历史跳转插件：支持为提问或回复添加备注与五色标签，内置分片加载与防漂移滚动锁，实时同步悬浮抽屉与右侧辅助栏并支持导出 Markdown/JSON。`Aux Pane Sidecar + Desktop UI`
 - 🟢 **[Finder Explorer (`finder-explorer`)](https://github.com/jinxingtaire/finder-explorer)** — 零外部依赖的 macOS 原生 MCP App 插件，提供对话内联文件卡片与右侧 `aux_pane` 目录浏览器，支持双击调用访达（`open -R`）定位工作区或 `.gemini` 产物文件。`macOS · MCP App + Rules`
 - 🟢 **[Antigravity Codex Monitor](https://github.com/Lyl101010/antigravity-codex-monitor)** — 面向本地 OpenAI Codex CLI（`codex exec`）的右侧栏 MCP App 实时监控与 `codex-worker` 派单套件，纯本地轮询展示实时命令、高亮 Diff 与缓存指标，并内置 Git `--worktree` 隔离。`MCP App + Skill`
+- 🟢 **[Ajia Harness](https://github.com/TsaiWinky/ajia-harness)** — Antigravity 侧边栏 MCP App，调用本机 Codex 或 Claude Code CLI 在独立 Git worktree 中执行编码任务，支持查看变更和验证结果，并人工批准合并。`MCP App + Skill`
 - 🟢 **[Skill Dock](https://github.com/gjellerup1857/antigravity-skill-dock)** — 零依赖本地 MCP App 技能库管理面板，支持按需将本地总库技能导入当前项目、检视生效规则与技能，并在修改后通过双栏 Diff 双向回同步至总库。`Cross-Platform · MCP App + Skill + Hooks`
 - 🟢 **[Agent Dock](https://github.com/gjellerup1857/antigravity-agent-dock)** — 零依赖本地自定义智能体管理 MCP App，支持对话内联新建永久 Agent（`/new-agent`）、通过 PostToolUse 雷达一键收录子代理（`/save-agent`）及开关零常驻 Token 的 `@rules:agent-` 提及桥接。`Cross-Platform · MCP App + Skills + Hooks`
 - 🟢 **[MCP Dock](https://github.com/gjellerup1857/antigravity-mcp-dock)** — 零依赖本地 MCP 服务器管理面板，支持对话内联新建或批量导入 Stdio / Streamable HTTP 配置（`/new-mcp`）、实时连通探测、三层作用域落盘，以及密文自动脱敏隔离。`Cross-Platform · MCP App + Skills + Hooks`
 - 🟢 **[AGY Projects Plugin Manager](https://github.com/dismasted-826/agy-projects-plugin-manager)** — 原生侧面板与全页栏 MCP App 插件管理器，通过本地插件池（`~/.gemini/plugin-pool`）实现全局与单项目独立管理，支持软链接无损还原、只读 `config.json` 感知、Git `info/exclude` 自动忽略与一键无损卸载。`Cross-Platform · MCP App`
+- 🟢 **[Forge (`agy-forge`)](https://github.com/Anshhh0306/agy-forge)** — 零 Token MCP App（`global` + `aux_pane`）配置工作台，涵盖插件、MCP、技能、规则、钩子与外链路径：支持公共库检索、Claude/Cursor/Codex 等仓库转换与 Git 更新、`server.json` 预编译切换及 MCP 探测与 `/` 导出。`Cross-Platform · MCP App`
 - 🟢 **[Scratchpad (`scratchpad-plugin`)](https://github.com/zxj0302/scratchpad-plugin)** — 零外部依赖的右侧栏分屏草稿纸与常用 Prompt 粘贴板 MCP App：支持本地原子自动保存、跨对话实时同步与冲突合并、一键发送或附给对话，并自适应中英文与深浅色主题。`Cross-Platform · MCP App`
 - 🟢 **[Antigravity iOS Simulator (`antigravity-ios-simulator`)](https://github.com/hooosberg/antigravity-ios-simulator)** — macOS 无头 iOS 模拟器右侧辅助面板插件，直连 CoreSimulator IOSurface 镜像画面并透传触控与硬件按键，内置单机静音及全局红绿灯 FIFO 排队网关（`sim-gate`），限制多会话并发仅运行一台模拟器。`macOS · Aux Pane Sidecar + Skill`
 - 🟢 **[Swarm Studio (`agy-hive-studio`)](https://github.com/pcchbdhwu/agy-hive-studio)** — 零外部依赖的只读 `/swarm` 群聊看板 MCP App（支持侧栏、全局与内嵌三端），融合 WebGL2 莫奈海天画境、零 Token 中文进度手账、ETag 增量轮询与 2 项技能。`Cross-Platform · MCP App + Skills`
@@ -198,6 +200,7 @@
 - 🟢 **[agy-memory](https://github.com/maxLWS/agy-memory)** — 零依赖本地跨对话记忆插件（CLI / Desktop / IDE）：启动注入只读快照，支持对话流、产物与 Swarm 面板全文检索、文件/报错历史回溯、带修订校验的 Markdown 笔记及本机 Codex/Claude 会话联查。`MCP + Hooks + Rules + CLI`
 - 🟢 **[agy-guard](https://github.com/q18270781127-ai/agy-guard)** — 纯本地运行的 Antigravity 安全护栏与审计插件（2.0 / IDE / CLI）：通过 `PreToolUse` 拦截高危命令与越界写入，自动保存 SHA-256 写前快照与 `diff`/`restore` 回滚，并提供离线插件安全审计。`MCP + Hooks + Rules + CLI`
 - 🟢 **[Antigravity Conversation Renamer MCP](https://github.com/falconchen/antigravity-conversation-renamer-mcp)** — 基于 `node:sqlite` 的本地 MCP 服务（含 `/rename` Skill 与话题偏离自动更新 Rule），免重启在 `.pbtxt`、SQLite FTS5 与 Protobuf 缓存间原子同步重命名会话标题。`MCP + Skill + Rules`
+- 🟢 **[Session Title](https://github.com/Daytimeflow/agy-session-title)** — Google Antigravity 会话结构化自动命名插件，支持零配置与后台异步双模式、手改标题自动上锁，以及中英双语 MCP App 面板实现历史批量预览、5 步回退与一键撤销。`macOS · Linux · MCP App + Hooks + Skill + Rules`
 - 🟢 **[Anti-Power](https://github.com/mikessslxxx/anti-power)** — 本地会话浏览与清理工具，支持集中查看并按需清理 Antigravity 桌面端与 `agy` CLI 的历史对话数据。`CLI / Session Utility`
 - 🟢 **[Compaction Guard](https://github.com/Riho-He/antigravity-compaction-guard)** — 纯 Python 3.9+ 标准库零依赖上下文守护与 SHA-256 固定版本 `/handoff` 接力插件：在 260k/300k 首字延迟悬崖前预警，支持崩溃安全会话对账与只读本地日志自测报告卡。`macOS · Linux · Hooks + Skill + Rules`
 - 🟢 **[Token Saver](https://github.com/PrySky-Labs/context-copy-tokens)** — 零外部依赖（`MIT`）、100% 纯离线工作区重度 Token 文件审计、代码函数签名骨架提取（节省 75% 上下文）与精简 `git diff` 打包插件。`Plugin + MCP + Skill + IDE Extension`
@@ -258,6 +261,7 @@
 
 - 🔵 **[Multigravity](https://github.com/GHSaiMo/antigravity-mobile)** — 开源（MIT）原生 iOS、Android 与 Web PWA 移动伴侣，通过本地 Go 网关（`mgy`）直连本机 IDE/CLI：支持实时对话与 `/swarm` 监控、灵动岛进度、APNs 锁屏审批、`5h`/`7d` 额度组件与端到端加密。`iOS / Android / PWA · Go Gateway`
 - 🔵 **[Antigravity Telegram Suite](https://github.com/emreturkmencom/antigravity-telegram-suite)** — 兼容 Antigravity 桌面独立版与 IDE 的 Telegram 远程控制机器人，支持手机端对话、切换模型与编排多智能体任务。`Telegram Gateway`
+- 🔵 **[Antigravity Telegram Bot](https://github.com/doublechest0/antigravity-telegram-bot)** — 基于原生 `agentapi` 的 Antigravity 一键式 Telegram 桥接机器人，无需 CDP 与 `agy` CLI 依赖。`Telegram Gateway`
 - 🔵 **[agy-remote-wecom](https://github.com/lukeinx/agy-remote-wecom)** — 在手机企业微信中通过出站 WebSocket 长连接（免公网服务器）远程遥控本机 `agy` 终端与后台 `agy acp` 会话，支持恢复历史会话、收发附件、切换模型/权限、卡片审批与产物回传。`macOS · Hooks + ACP`
 - 🔵 **[Gerdr](https://github.com/gerdr-dev/gerdr)** — `MIT` 开源桌面、浏览器和手机端界面，以 ACP 客户端驱动 `agy acp`，与 Claude Code、Codex、Gemini CLI 分屏并行；手机经加密中继或 Tailscale 连接，面板可接 Slack / 飞书消息。 `macOS · Windows · Web · Android`
 - 🔵 **[Agent Remote](https://github.com/PrySky-Labs/agent-remote)** — 开源（MIT，零依赖）Antigravity 2.0 原生插件、MCP 服务与生命周期 Hook 桥接器：15 秒相机扫码直连（免聊天软件与注册），支持 `Win+L` 锁屏声音提醒、免提语音回复与零知识 `AES-256-GCM` 端到端加密。`macOS · Windows · Linux · Plugin + MCP + Hooks`
@@ -437,6 +441,7 @@
 - 🟡 **[Antigravity Tradução PT-BR](https://github.com/Emertels/Antigravity-Traducao-PTBR)** — 巴西葡萄牙语桌面端本地化语言包。`pt-BR`
 - 🟡 **[Antigravity Smart RTL (`mmnaderi`)](https://github.com/mmnaderi/antigravity-rtl)** — 面向 Antigravity 与 IDE 的智能从右向左（波斯语 / 阿拉伯语 / 希伯来语）排版补丁，确保英文与代码块保持原样。`RTL`
 - 🟡 **[RZ Antigravity RTL](https://github.com/rezasalimi01/rz-antigravity-rtl)** — 高性能从右向左（波斯语 / 阿拉伯语）排版引擎，严格隔离 Monaco 代码编辑器区域。`RTL`
+- 🟡 **[AntiGravity RU (`Lasckuer`)](https://github.com/Lasckuer/antigravity-ru)** — 面向 Windows / macOS / Linux 的 Antigravity 2.0 零遥测俄语本地化与 UX 套件：含保留英文开发术语的 Dev-Russian 模式、本地提示词密钥防护、三标签设置面板、SHA-256 校验安装与一键无损还原。`ru-RU`
 
 ---
 
