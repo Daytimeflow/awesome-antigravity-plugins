@@ -271,7 +271,7 @@
 - 🟢 **[cc-suite (`xiaolai`)](https://github.com/xiaolai/cc-suite)** — 跨智能体一体化同步与互调插件：在同一工程内共享单源 `AGENTS.md` 规则、技能库、镜像 Hooks 与 MCP 服务，打通 Claude Code、Codex CLI 与 `agy` CLI 双向派单。`Claude ↔ Codex ↔ agy`
 - 🟢 **[Antigravity Migrate Kit](https://github.com/sipki-tech/antigravity-migrate-kit)** — 沙箱优先的零依赖 Node.js 迁移工具包，将 Claude Code 配置（`CLAUDE.md`、技能、子代理、Hook、MCP 与插件）迁移至 Antigravity，内置凭据脱敏、三重校验与快照回滚。`Claude Code → agy · Skills + Subagents + CLI`
 - 🟢 **[IDE & AI Rules Sync](https://github.com/PrySky-Labs/settings-sync-ide)** — 零外部依赖（`MIT`）、100% 本地跨宿主指令规则同步器（`AGENTS.md`、`CLAUDE.md`、`GEMINI.md`、`.cursorrules`、`Copilot`、`Cline`），支持写前 `.bak` 自动备份与本地多 IDE 配置迁移。`Plugin + MCP + Skill + IDE Extension`
-- **[Multi Chat](https://github.com/PrySky-Labs/ai-multi-chat)** (`🟢` MIT，零依赖) — 多智能体协作与本地 `stdio` MCP 服务器，连接 Claude Code、OpenAI Codex、GitHub Copilot CLI、Gemini CLI、Ollama 与自定义 API 密钥（OpenRouter、DeepSeek、Groq），支持只读交叉审查与并行对比。
+- 🟢 **[Multi Chat](https://github.com/PrySky-Labs/ai-multi-chat)** — 零依赖 MIT 多智能体协作与本地 `stdio` MCP 服务，连接 Claude Code、OpenAI Codex、GitHub Copilot CLI、Gemini CLI、Ollama 与 API 密钥（OpenRouter、DeepSeek、Groq），支持只读交叉审查与并行对比。`MCP + Skill + Rules`
 
 ### ACP / MCP 服务端与外部宿主接入
 
