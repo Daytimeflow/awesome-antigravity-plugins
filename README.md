@@ -169,6 +169,7 @@
 - 🟢 **[AGY Usage (`ahmetdotsh`)](https://github.com/ahmetdotsh/agy-usage)** — Native sidecar plugin for token usage analytics, API-equivalent cost estimation, and prompt cache savings. `Aux Pane Sidecar`
 - 🟢 **[AGY Context Dashboard](https://github.com/wycocoyu/agy-context-dashboard)** — Real-time context window, token usage, cache hit rate, and quota dashboard for Antigravity. `Sidecar`
 - 🟢 **[Antigravity Desktop Context](https://github.com/dimitr-io/antigravity-desktop-context)** — Live `/context` side panel inspector for the Antigravity 2.0 desktop app. `Aux Pane Sidecar`
+- 🟢 **[Antigravity Context Intelligence](https://github.com/souhhcong/antigravity-context-intelligence)** — Local context window monitor with a 10-category token breakdown, cache hit rate and miss causes, learned compaction thresholds, session cost and quota, a 4-tab `agy` TUI, and opt-in guardrail hooks, using 0 extra LLM tokens. `Aux Pane Sidecar + CLI statusLine + IDE Extension`
 
 ### Antigravity IDE & VS Code Quota Panels
 
