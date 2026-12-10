@@ -282,6 +282,7 @@
 - 🟢 **[Antigravity Migrate Kit](https://github.com/sipki-tech/antigravity-migrate-kit)** — Sandbox-first Node.js toolkit porting Claude Code setups (`CLAUDE.md`, skills, subagents, hooks, MCP servers, permissions, and v2 plugins) to Antigravity (`agy 1.5.18+`) with secret redaction, 3-gate verification, and SHA-256 rollback. `Claude Code → agy · Skills + Subagents + CLI`
 - 🟢 **[IDE & AI Rules Sync](https://github.com/PrySky-Labs/settings-sync-ide)** — Zero-dependency (`MIT`), 100% local cross-harness instruction synchronizer (`AGENTS.md`, `.agents/AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `.cursorrules`, `Copilot`, `Cline`) with automatic `.bak` backups and local IDE profile migration. `Plugin + MCP + Skill + IDE Extension`
 - 🟢 **[Claude Code Sessions (`cc-socks-mcp`)](https://github.com/hokanosekai/cc-socks-mcp)** — Zero-dependency Python stdlib MCP server bridging live Claude Code terminals over native `cc-socks` peer Unix sockets and headless `claude -p` subagents, with an Auto-wake MCP App side panel (`ui/message` SSE push) and a `wait-inbox` watcher. `macOS / Linux · MCP App + MCP + Skill`
+- 🟢 **[Multi Chat](https://github.com/PrySky-Labs/ai-multi-chat)** — Zero-dependency MIT multi-agent workflow & `stdio` MCP server bridging local Claude Code, OpenAI Codex, GitHub Copilot CLI, Gemini CLI, Ollama & API keys (OpenRouter, DeepSeek, Groq) for read-only cross-review & comparison. `MCP + Skill + Rules`
 
 ### ACP / MCP Servers & External Harness Providers
 
