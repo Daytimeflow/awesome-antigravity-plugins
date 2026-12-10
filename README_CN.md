@@ -104,7 +104,7 @@
 - 🟢 **[Antigravity Inline Editor](https://github.com/mustafaakben/antigravity-inline-editor)** — 为 Antigravity 桌面端提供带自动保存、查找替换、批注与引用功能的内联编辑标签页。`Aux Pane Sidecar`
 - 🔵 **[Agy Bookmarks (`agy-bookmarks`)](https://github.com/LNPANDY/agy-bookmarks)** — 零外部依赖的会话内消息书签与跨长历史跳转插件：支持为提问或回复添加备注与五色标签，内置分片加载与防漂移滚动锁，实时同步悬浮抽屉与右侧辅助栏并支持导出 Markdown/JSON。`Aux Pane Sidecar + Desktop UI`
 - 🟢 **[Finder Explorer (`finder-explorer`)](https://github.com/jinxingtaire/finder-explorer)** — 零外部依赖的 macOS 原生 MCP App 插件，提供对话内联文件卡片与右侧 `aux_pane` 目录浏览器，支持双击调用访达（`open -R`）定位工作区或 `.gemini` 产物文件。`macOS · MCP App + Rules`
-- 🟢 **[Antigravity Codex Monitor](https://github.com/Lyl101010/antigravity-codex-monitor)** — 面向本地 OpenAI Codex CLI（`codex exec`）的右侧栏 MCP App 实时监控与 `codex-worker` 派单套件，纯本地轮询展示实时命令、高亮 Diff 与缓存指标，并内置 Git `--worktree` 隔离。`MCP App + Skill`
+- 🟢 **[Antigravity Codex Monitor](https://github.com/Lyl101010/antigravity-codex-monitor)** — Antigravity 右侧栏原生 MCP App，支持用本机 Codex CLI 和 DeepSeek Harness（DSH）双执行器并行派单。可以在任务运行中插队发送补充指令，实时查看命令、Diff 和 Token／缓存指标，支持 Git worktree 隔离。`MCP App + Skill`
 - 🟢 **[Ajia Harness](https://github.com/TsaiWinky/ajia-harness)** — Antigravity 侧边栏 MCP App，调用本机 Codex 或 Claude Code CLI 在独立 Git worktree 中执行编码任务，支持查看变更和验证结果，并人工批准合并。`MCP App + Skill`
 - 🟢 **[Skill Dock](https://github.com/gjellerup1857/antigravity-skill-dock)** — 零依赖本地 MCP App 技能库管理面板，支持按需将本地总库技能导入当前项目、检视生效规则与技能，并在修改后通过双栏 Diff 双向回同步至总库。`Cross-Platform · MCP App + Skill + Hooks`
 - 🟢 **[Agent Dock](https://github.com/gjellerup1857/antigravity-agent-dock)** — 零依赖本地自定义智能体管理 MCP App，支持对话内联新建永久 Agent（`/new-agent`）、通过 PostToolUse 雷达一键收录子代理（`/save-agent`）及开关零常驻 Token 的 `@rules:agent-` 提及桥接。`Cross-Platform · MCP App + Skills + Hooks`
