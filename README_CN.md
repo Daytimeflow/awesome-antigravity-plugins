@@ -253,6 +253,7 @@
 - 🔵 **[Multisim Lab Kit (`multisim-lab-kit`)](https://github.com/pcchbdhwu/multisim-lab-kit)** — 面向 NI Multisim 14.0–14.3 的电工电子实验插件，集成 93→3 零死锁 MCP 检索壳、`#32770` 虚拟示波器双踪与李萨如像素级核验及防抢焦 Win32 桌面租约。`Windows · MCP + Skill`
 - 🔵 **[Mint](https://github.com/mintdotgg/mint-antigravity-plugin)** — MIT 开源插件，通过 OAuth 连接 Mint 托管 MCP，可浏览项目、获取已完成的 GLB 文件，并根据文本或图片生成 3D 模型；生成会消耗 Mint Credits。`MCP`
 - 🟢 **[Podcast to Notion](https://github.com/JinghaoZhao/podcast-to-notion-skill)** — Apple Silicon 本地播客转写技能（Senko CoreML + MLX Qwen3-ASR，零 API Key），支持小宇宙与中英紫底双语 Notion MCP 同步。`macOS · Skill + Notion MCP`
+- 🔵 **[Mearl](https://github.com/mearlhq/mearl)** — 开源（`Apache-2.0`）本地 CLI、Skill 与可选 MCP 服务，让 Antigravity 复用已登录 Chrome 标签页与 Cookie，支持抓包、实时 Mock 与桌面/手机 Provider 扩展。`Cross-Platform · Skill + CLI + MCP`
 
 ---
 
