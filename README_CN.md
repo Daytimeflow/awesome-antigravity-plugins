@@ -284,6 +284,7 @@
 - 🟢 **[IDE & AI Rules Sync](https://github.com/PrySky-Labs/settings-sync-ide)** — 零外部依赖（`MIT`）、100% 本地跨宿主指令规则同步器（`AGENTS.md`、`CLAUDE.md`、`GEMINI.md`、`.cursorrules`、`Copilot`、`Cline`），支持写前 `.bak` 自动备份与本地多 IDE 配置迁移。`Plugin + MCP + Skill + IDE Extension`
 - 🟢 **[Claude Code Sessions (`cc-socks-mcp`)](https://github.com/hokanosekai/cc-socks-mcp)** — 零依赖 Python 标准库 MCP 服务，通过原生 `cc-socks` Unix 套接字桥接活跃 Claude Code 终端与无头 `claude -p` 子代理，附带 SSE 自动唤醒侧栏（`ui/message`）与 `wait-inbox` 监听。`macOS / Linux · MCP App + MCP + Skill`
 - 🟢 **[Multi Chat](https://github.com/PrySky-Labs/ai-multi-chat)** — 零依赖 MIT 多智能体协作与本地 `stdio` MCP 服务，连接 Claude Code、OpenAI Codex、GitHub Copilot CLI、Gemini CLI、Ollama 与 API 密钥（OpenRouter、DeepSeek、Groq），支持只读交叉审查与并行对比。`MCP + Skill + Rules`
+- 🟢 **[Claude Code Compatibility (`antigravity-cc-compat`)](https://github.com/hokanosekai/antigravity-cc-compat)** — 通过原生生命周期钩子自动发现并注入 Claude Code 项目指令（`CLAUDE.md`、`CLAUDE.local.md`、`.claude/CLAUDE.md` 及路径匹配规则 `.claude/rules/`）到 Antigravity 会话中。`Cross-Platform · Hooks + Skill + Rules`
 
 ### ACP / MCP 服务端与外部宿主接入
 
